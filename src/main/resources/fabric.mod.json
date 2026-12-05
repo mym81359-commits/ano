@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "thanosmod",
+  "version": "${version}",
+  "name": "Thanos Mod",
+  "description": "Venuzdonoa + Infinity Gauntlet",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["net.example.thanosmod.ThanosMod"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" N ", " N ", " S "],
+  "key": { "N": "minecraft:netherite_ingot", "S": "minecraft:nether_star" },
+  "result": { "id": "thanosmod:venuzdonoa", "count": 1 }
+}
